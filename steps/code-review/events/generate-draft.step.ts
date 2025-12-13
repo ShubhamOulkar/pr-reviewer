@@ -1,8 +1,8 @@
 import { EventConfig, Handlers } from 'motia'
 import { z } from 'zod'
-import { getGeminiAIChatService } from 'src/gemini-service/gemini-service'
-import { type Finding, type GenerateDraftWithGemini, generateDraftSchema , generateDraftJson} from 'src/schema/schema'
-import { fetchDiffFromGitHub } from 'src/utils/fetchDiffGithub'
+import { getGeminiAIChatService } from 'service/gemini-service/gemini-service'
+import { type Finding, type GenerateDraftWithGemini, generateDraftSchema , generateDraftJson} from 'service/schema/schema'
+import { fetchDiffFromGitHub } from 'service/utils/fetchDiffGithub'
 
 /**
  * Input schema for the Generator node
@@ -11,7 +11,7 @@ const inputSchema = z.object({
   reviewId: z.string(),
   repository: z.string(),
   repositoryOwner: z.string(),
-  pullRequestNumber: z.number().nullable(),
+  pullRequestNumber: z.number(),
   commitSha: z.string(),
   branch: z.string()
 })
@@ -23,7 +23,7 @@ export const config: EventConfig = {
   subscribes: ['code_review.requested'],
   emits: ['review.draft_generated'],
   virtualSubscribes: ['review.pipeline.start'],
-  flows: ['code-review-pipeline'],
+  flows:['code-review-pipeline'],
   input: inputSchema
 }
 

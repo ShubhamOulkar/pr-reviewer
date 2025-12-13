@@ -1,8 +1,8 @@
 import { EventConfig, Handlers } from 'motia'
 import { z } from 'zod'
-import { type Critique, critiqueJson, critiqueSchema } from 'src/schema/schema'
-import { getGeminiAIChatService } from 'src/gemini-service/gemini-service'
-import { fetchDiffFromGitHub } from 'src/utils/fetchDiffGithub'
+import { type Critique, critiqueJson, critiqueSchema } from 'service/schema/schema'
+import { getGeminiAIChatService } from 'service/gemini-service/gemini-service'
+import { fetchDiffFromGitHub } from 'service/utils/fetchDiffGithub'
 
 /**
  * Input schema for the Critic node
@@ -11,7 +11,7 @@ const inputSchema = z.object({
   reviewId: z.string(),
   repository: z.string(),
   repositoryOwner: z.string(),
-  pullRequestNumber: z.number().nullable(),
+  pullRequestNumber: z.number(),
   commitSha: z.string(),
   findingsCount: z.number()
 })
@@ -21,8 +21,8 @@ export const config: EventConfig = {
   name: 'CritiqueDraftReview',
   description: 'Critic Agent: Meta-analyzes the draft review for accuracy, completeness, and actionability',
   subscribes: ['review.draft_generated'],
+  flows:['code-review-pipeline'],
   emits: ['review.critique_completed'],
-  flows: ['code-review-pipeline'],
   input: inputSchema
 }
 

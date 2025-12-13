@@ -200,6 +200,7 @@ async function postPullRequestReview(
   const body = formatReviewBody(review)
 
   try {
+    logger.info(`https://api.github.com/repos/${owner}/${repo}/pulls/${prNumber}/reviews`)
     const response = await fetch(
       `https://api.github.com/repos/${owner}/${repo}/pulls/${prNumber}/reviews`,
       {

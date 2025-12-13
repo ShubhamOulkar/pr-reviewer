@@ -13,14 +13,14 @@
   ],
   "dependencies": {
     "@google/genai": "^1.31.0",
-    "@motiadev/adapter-bullmq-events": "^0.15.5-beta.173",
-    "@motiadev/core": "^0.15.5-beta.173",
-    "@motiadev/plugin-bullmq": "^0.15.5-beta.173",
-    "@motiadev/plugin-endpoint": "^0.15.5-beta.173",
-    "@motiadev/plugin-logs": "^0.15.5-beta.173",
-    "@motiadev/plugin-observability": "^0.15.5-beta.173",
-    "@motiadev/plugin-states": "^0.15.5-beta.173",
-    "motia": "^0.15.5-beta.173",
+    "@motiadev/adapter-bullmq-events": "^0.15.4-beta.169",
+    "@motiadev/core": "^0.15.4-beta.169",
+    "@motiadev/plugin-bullmq": "^0.15.4-beta.169",
+    "@motiadev/plugin-endpoint": "^0.15.4-beta.169",
+    "@motiadev/plugin-logs": "^0.15.4-beta.169",
+    "@motiadev/plugin-observability": "^0.15.4-beta.169",
+    "@motiadev/plugin-states": "^0.15.4-beta.169",
+    "motia": "^0.15.4-beta.169",
     "zod": "^4.1.12"
   },
   "devDependencies": {

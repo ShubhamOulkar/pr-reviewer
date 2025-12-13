@@ -12,29 +12,29 @@ importers:
         specifier: ^1.31.0
         version: 1.32.0
       '@motiadev/adapter-bullmq-events':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
       '@motiadev/core':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
       '@motiadev/plugin-bullmq':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@motiadev/adapter-bullmq-events@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)))(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@motiadev/adapter-bullmq-events@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)))(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       '@motiadev/plugin-endpoint':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))
       '@motiadev/plugin-logs':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-browser@0.15.5-beta.173)(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(use-sync-external-store@1.6.0(react@19.2.1))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-browser@0.15.4-beta.170-980856)(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(use-sync-external-store@1.6.0(react@19.2.1))
       '@motiadev/plugin-observability':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))
       '@motiadev/plugin-states':
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       motia:
-        specifier: ^0.15.5-beta.173
-        version: 0.15.5-beta.173(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(lightningcss@1.30.2)(monaco-editor@0.55.1)(typescript@5.9.3)(use-sync-external-store@1.6.0(react@19.2.1))
+        specifier: ^0.15.4-beta.169
+        version: 0.15.4-beta.170-980856(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(lightningcss@1.30.2)(monaco-editor@0.55.1)(typescript@5.9.3)(use-sync-external-store@1.6.0(react@19.2.1))
       zod:
         specifier: ^4.1.12
         version: 4.1.13
@@ -58,11 +58,11 @@ packages:
   '@amplitude/analytics-connector@1.6.4':
     resolution: {integrity: sha512-SpIv0IQMNIq6SH3UqFGiaZyGSc7PBZwRdq7lvP0pBxW8i4Ny+8zwI0pV+VMfMHQwWY3wdIbWw5WQphNjpdq1/Q==}
 
-  '@amplitude/analytics-core@2.33.0':
-    resolution: {integrity: sha512-56m0R12TjZ41D2YIghb/XNHSdL4CurAVyRT3L2FD+9DCFfbgjfT8xhDBnsZtA+aBkb6Yak1EGUojGBunfAm2/A==}
+  '@amplitude/analytics-core@2.34.0':
+    resolution: {integrity: sha512-sCZNQzwXHMSGcp/ylVvnBJ70Wnk5cggIY8nkmvS1YAN8bDDaVo3swOwyhAEigXK/FcZyczSNiOa3TlDvppiYEw==}
 
-  '@amplitude/analytics-node@1.5.26':
-    resolution: {integrity: sha512-0ewJ+u+IDCjFFDl+YRlILEcFFhbUUTq3Gh2qcxsl/rRwuQY+13H4q+1c+FOMShb5KZfvj//rk60+ZPOOG3YDAg==}
+  '@amplitude/analytics-node@1.5.27':
+    resolution: {integrity: sha512-aznALtm2/jfv6A1cAJa4mXx59KkNin5Swp+wzvO2TdII6vTSymatifUFfB/xt7xbV8Hi49ZKAurpqC/OgLzA1g==}
 
   '@babel/code-frame@7.27.1':
     resolution: {integrity: sha512-cjQ7ZlQ0Mv3b47hABuTevyTuYN4i+loJKGeV9flcCgIK37cCXRh+L1bd3iBHlynerhQ7BhCkn2BPbQUL+rGqFg==}
@@ -598,88 +598,88 @@ packages:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@motiadev/adapter-bullmq-events@0.15.5-beta.173':
-    resolution: {integrity: sha512-umBQdsDfMQeFyltj57XtoPOk8YN3V01E/H+ZO2tHvoqy6uGu0Zh7YvaHaZZlm3zZoCWbW9bERgan8YZLh0qFBA==}
+  '@motiadev/adapter-bullmq-events@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-nnn8drhWmMkLWf4W2gNC5o/tvvaULLYgXcIiT5KId3HIG2yJgVnhUlCYzplmSDfLNGYxFthxk/GVaPlRMJSdmA==}
     peerDependencies:
       '@motiadev/core': '>=0.8.0'
 
-  '@motiadev/adapter-redis-cron@0.15.5-beta.173':
-    resolution: {integrity: sha512-zjxK4IyzgrjBhz6pZkLGiZeiHGSBt2FAVny1rMCQ0lSj1T8sXRj+yF2hCjFAU6OBVYIKU/w/AfQpFUkEp6/L7w==}
+  '@motiadev/adapter-redis-cron@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-sCQxdHpaqV/ucVLrRH1gG15chPLlu2c0JPnlJmOSPXpMct8Yz3f1J299uu44nB9gRhNSj84OhCgX3/+H2So1CA==}
     peerDependencies:
       '@motiadev/core': '>=0.8.0'
 
-  '@motiadev/adapter-redis-state@0.15.5-beta.173':
-    resolution: {integrity: sha512-QmcLNEVsT6vrbZYAZmvqHFGICfOsx/dx1rQCEdJAZ7xKjyBNEqEBewqpZxS43kAAnzXWKConrvGcAOPkASJ7Hg==}
+  '@motiadev/adapter-redis-state@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-5bOfnN49pqjr81I5TvhmuOsmyhYKeFJAvp4Q2bQaa8zs+KWlxja0ycj5kXq34+fpXSp8BxQvqHxW36cYIt6Jwg==}
     peerDependencies:
       '@motiadev/core': '>=0.8.0'
 
-  '@motiadev/adapter-redis-streams@0.15.5-beta.173':
-    resolution: {integrity: sha512-DUWDM8jIGBfejYI1gb6rPiUJ9GYJ5aIBoigFAs7yY/aQb2KFaPcFFqfhkNni86kkCgh8scs6xhmmiMPru+aVIw==}
+  '@motiadev/adapter-redis-streams@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-xukMxyxuBIB2RM9mW+CnVYbQm8o/0bnIOGID4uvf2cIgq/MM618Q3a55V74DronuaR55KX3MFaaO/J0DRFQk9g==}
     peerDependencies:
       '@motiadev/core': '>=0.8.0'
 
-  '@motiadev/core@0.15.5-beta.173':
-    resolution: {integrity: sha512-4dPoXclyIpc9gjOeb8ptTNbr+1nPm9mvfNx0ogbGVaRkQpBHWrYNRn3VBAJsuSwbq3WiGXUnwNn6eik/7j+T7g==}
+  '@motiadev/core@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-381D+8nrcix13v77wZkhQt/1xladMyja+ciS6UY8CXlC3MfvhvmwHkObGhHDPtCsLfXjXuZmQXYndc76r+Ne7Q==}
     peerDependencies:
       redis: ^5.0.0
 
-  '@motiadev/plugin-bullmq@0.15.5-beta.173':
-    resolution: {integrity: sha512-ah9tCAEZiNWP6U/f7Xi2SuOE8T7Ar3qHUFy5So4qOYOhq1bcYhh9vjZkKkVafTA22X+5v4Zuxls9/Y4jBWsGhA==}
+  '@motiadev/plugin-bullmq@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-xg7ZNCxXr4rBiVuA4MgUqTOPa1KLIUheMoM/Bffli2r+AitegyuRvpC9SBuI8Wj09uJJzK5z+Xrn4mBmmX1iVg==}
     peerDependencies:
-      '@motiadev/adapter-bullmq-events': 0.15.5-beta.173
-      '@motiadev/core': 0.15.5-beta.173
-      '@motiadev/stream-client-react': 0.15.5-beta.173
-      '@motiadev/ui': 0.15.5-beta.173
+      '@motiadev/adapter-bullmq-events': 0.15.4-beta.170-980856
+      '@motiadev/core': 0.15.4-beta.170-980856
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856
+      '@motiadev/ui': 0.15.4-beta.170-980856
 
-  '@motiadev/plugin-endpoint@0.15.5-beta.173':
-    resolution: {integrity: sha512-4RoY9OUK7KEz1iyGEWXkfjbhbF5zbSmzaFpIyX26nwu/oEXjAvYesiCfHlj/qzVlb5FRZ+YMegO/cHsq7u4a6w==}
+  '@motiadev/plugin-endpoint@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-SoZ37pMrry2YCKOnHPky/9Fn7dUTzSganYequn3LO4D9ulYUdwM4cccLXhR8saBNYqfm6lBHzWmS9w/tx4y6jw==}
     peerDependencies:
-      '@motiadev/core': 0.15.5-beta.173
-      '@motiadev/stream-client-react': 0.15.5-beta.173
-      '@motiadev/ui': 0.15.5-beta.173
+      '@motiadev/core': 0.15.4-beta.170-980856
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856
+      '@motiadev/ui': 0.15.4-beta.170-980856
 
-  '@motiadev/plugin-logs@0.15.5-beta.173':
-    resolution: {integrity: sha512-hBioJIgpEtVHU6caBgvDrchWvdM9vafcO36OlmaNyJPGTSUORrwZpk1mArJoMzBrVnd2iV3nwL1peB4LG8zVmg==}
+  '@motiadev/plugin-logs@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-OJO9D70J55qhUxwqP7ylryFL7eHDysss9v6pIkr8O8gHiM88U1w5kqd0PU2wfpgJB6D29xJDMp7/UPEx4CjGKg==}
     peerDependencies:
-      '@motiadev/core': 0.15.5-beta.173
-      '@motiadev/stream-client-browser': 0.15.5-beta.173
-      '@motiadev/ui': 0.15.5-beta.173
+      '@motiadev/core': 0.15.4-beta.170-980856
+      '@motiadev/stream-client-browser': 0.15.4-beta.170-980856
+      '@motiadev/ui': 0.15.4-beta.170-980856
 
-  '@motiadev/plugin-observability@0.15.5-beta.173':
-    resolution: {integrity: sha512-hSPC5evCUcBh4ad6XmWuHKVMD9mZLaEs5rSoQPRdNlDf5DCzZa9wMfMCZEbPOlZLyMuIYWiY59Mo23wb0FSXeA==}
+  '@motiadev/plugin-observability@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-9y0YNPg3q+uhhs2W7RX63X1EFbQXmWTBPOoAzoxTyjnyExhauSk9YAAe+T2MhXOij9ur6U/46j96g3YtXzRuag==}
     peerDependencies:
-      '@motiadev/core': 0.15.5-beta.173
-      '@motiadev/stream-client-react': 0.15.5-beta.173
-      '@motiadev/ui': 0.15.5-beta.173
+      '@motiadev/core': 0.15.4-beta.170-980856
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856
+      '@motiadev/ui': 0.15.4-beta.170-980856
 
-  '@motiadev/plugin-states@0.15.5-beta.173':
-    resolution: {integrity: sha512-TTCKUxYYBxYd/Eh2pAXQxzB8Agu5R3Vr4Ua5a1cc/cqajT2PjbQfuOQl+e+1N/EkmFN2XxrD2CBAGibSBHlS+g==}
+  '@motiadev/plugin-states@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-h53TaBI9D4X9vU/Q9YoCdJzIvP7RdNnZvIEHXKJ494N+nqETiItzhWYbrmhTMfH1l3y3JtuyeRg8fod0R1GPOQ==}
     peerDependencies:
-      '@motiadev/core': 0.15.5-beta.173
-      '@motiadev/ui': 0.15.5-beta.173
+      '@motiadev/core': 0.15.4-beta.170-980856
+      '@motiadev/ui': 0.15.4-beta.170-980856
 
-  '@motiadev/stream-client-browser@0.15.5-beta.173':
-    resolution: {integrity: sha512-ISRedtYHyvSTw1hogMMKQ52P4YOuiy/7FqsxPKWqZTnO2foBb+YxzCoc8F+eCFJ1S8NYto1MnaFxMnCwLiZ7mg==}
+  '@motiadev/stream-client-browser@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-gU4w1vTQIAQ9pqwivlEjdGYmrCo24dUMhEXvGONoR+bC5fGzvm52GxkE+O1tHuH+ElMRBZEo80nXZTRijCSbeg==}
 
-  '@motiadev/stream-client-node@0.15.5-beta.173':
-    resolution: {integrity: sha512-Qy5WRVimOn9genHl5sG1VLi+/cy+V/hf6j4yFtD7g+EGv3ZO9eBj6prVmIIoCrOe5dEqjyQ9YMfu0ZmWXmqqQg==}
+  '@motiadev/stream-client-node@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-2cPq/3OHf+mCJX0AnbmV6OpcPmO7SXv0T2F8iAmeuM+XpeuPoaTqOja/eCbRCZdEjLT/MWPhReD6LQGSo0cNCA==}
 
-  '@motiadev/stream-client-react@0.15.5-beta.173':
-    resolution: {integrity: sha512-QQld1lp9iW7Os/o//1JR3jtGn4ioEnUfjnLoaU5xlxuDtwxI5PXstu95tyV8YkECnLje2i5Wqrp0aaB4Hvt1Ow==}
+  '@motiadev/stream-client-react@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-HFDjEOieIL64qjRtxsmF/2PC4y4dT0a21ZKVAab6Ig1TlHZn3isM39fsOpQT5y0hBViqPuTDDNb2INQ2DAxVyg==}
     peerDependencies:
       react: ^19.1.0
 
-  '@motiadev/stream-client@0.15.5-beta.173':
-    resolution: {integrity: sha512-WOJBN6nasGYKzAwOtwbhwL4QDQwYEfYLESngzFZh44+8DXNEjsXMt2wOPQQiZLOrdffdTm7r4BVpO8R7OM89VQ==}
+  '@motiadev/stream-client@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-RbIXNngeAnayGI57RC/b05Am7bwLinh8pKzMOhHVH9MCBiS1m8ykmklbM4bJWNmhVlBP43IRCYgoOXtZNJVv7w==}
 
-  '@motiadev/ui@0.15.5-beta.173':
-    resolution: {integrity: sha512-KZo54nySiVDqNmIX2o5IuqWgSzva6Xi0DMHybFxFGPfcf4g8kRZzAXstd5gDQwLo1x1YwZMwPLmNGm5/AcK/MQ==}
+  '@motiadev/ui@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-vzLLW5DL92ocpLC7VJENztz9+T+K/p0AlXXC+kKDe3Q/cI4yACEE10PLkbmtQq1wY1/Ggv8ns8nkyOuGaeU+4Q==}
     peerDependencies:
       react: ^19.1.0
       react-dom: ^19.1.0
 
-  '@motiadev/workbench@0.15.5-beta.173':
-    resolution: {integrity: sha512-v/hlr4NH5Lc/53dPRLriNswycZiC+yOXavgdALmcWfClgyN3jMwzR00r45VthQYP9RtQ9edAJ7I+/yRgJqvIjA==}
+  '@motiadev/workbench@0.15.4-beta.170-980856':
+    resolution: {integrity: sha512-yT2u0iiJZ2QdWKYIlBHXCmqxymNglh3AMIY+l5nsJ4kHXCJXDYy9oMHv/+HzywVWlCvztxvY4ue7idrki1NfPg==}
 
   '@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.3':
     resolution: {integrity: sha512-QZHtlVgbAdy2zAqNA9Gu1UpIuI8Xvsd1v8ic6B2pZmeFnFcMWiPLfWXh7TVw4eGEZ/C9TH281KwhVoeQUKbyjw==}
@@ -1632,8 +1632,8 @@ packages:
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
 
-  baseline-browser-mapping@2.9.5:
-    resolution: {integrity: sha512-D5vIoztZOq1XM54LUdttJVc96ggEsIfju2JBvht06pSzpckp3C7HReun67Bghzrtdsq9XdMGbSSB3v3GhMNmAA==}
+  baseline-browser-mapping@2.9.6:
+    resolution: {integrity: sha512-v9BVVpOTLB59C9E7aSnmIF8h7qRsFpx+A2nugVMTszEOMcfjlZMsXRm4LF23I3Z9AJxc8ANpIvzbzONoX9VJlg==}
     hasBin: true
 
   bignumber.js@9.3.1:
@@ -1825,8 +1825,8 @@ packages:
     resolution: {integrity: sha512-p0SaNjrHOnQeR8/VnfGbmg9te2kfyYSQ7Sc/j/6DtPL3JQvKxmjO9TSjNFpujqV3vEYYBvNNvXSxzyksBWAx1Q==}
     engines: {node: '>=12.0.0'}
 
-  cron@4.3.5:
-    resolution: {integrity: sha512-hKPP7fq1+OfyCqoePkKfVq7tNAdFwiQORr4lZUHwrf0tebC65fYEeWgOrXOL6prn1/fegGOdTfrM6e34PJfksg==}
+  cron@4.4.0:
+    resolution: {integrity: sha512-fkdfq+b+AHI4cKdhZlppHveI/mgz2qpiYxcm+t5E5TsxX7QrLS1VE0+7GENEk9z0EeGPcpSciGv6ez24duWhwQ==}
     engines: {node: '>=18.x'}
 
   cross-spawn@7.0.6:
@@ -2695,8 +2695,8 @@ packages:
   monaco-editor@0.55.1:
     resolution: {integrity: sha512-jz4x+TJNFHwHtwuV9vA9rMujcZRb0CEilTEwG2rRSpe/A7Jdkuj8xPKttCgOh+v/lkHy7HsZ64oj+q3xoAFl9A==}
 
-  motia@0.15.5-beta.173:
-    resolution: {integrity: sha512-F2w1HvyepFfIkwbYknSBjH9akW/MxOENWgsO7ThJBcCw+BDs8tsMYkmiJyKyHUQETcMgEpT2LAtq7yvAuOfb+g==}
+  motia@0.15.4-beta.170-980856:
+    resolution: {integrity: sha512-m+DjpOio8qnBngF3q6HlUZkSAwZ4t5SY0Vyly6Psj1RceTdDt1Q6Jqgw/bEGjleOw9Ryw2wtA1hzKpoe0wzUAA==}
     hasBin: true
 
   ms@2.0.0:
@@ -3505,15 +3505,15 @@ snapshots:
 
   '@amplitude/analytics-connector@1.6.4': {}
 
-  '@amplitude/analytics-core@2.33.0':
+  '@amplitude/analytics-core@2.34.0':
     dependencies:
       '@amplitude/analytics-connector': 1.6.4
       tslib: 2.8.1
       zen-observable-ts: 1.1.0
 
-  '@amplitude/analytics-node@1.5.26':
+  '@amplitude/analytics-node@1.5.27':
     dependencies:
-      '@amplitude/analytics-core': 2.33.0
+      '@amplitude/analytics-core': 2.34.0
       tslib: 2.8.1
 
   '@babel/code-frame@7.27.1':
@@ -3932,34 +3932,34 @@ snapshots:
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
 
-  '@motiadev/adapter-bullmq-events@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
+  '@motiadev/adapter-bullmq-events@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
     dependencies:
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
       bullmq: 5.65.1
       ioredis: 5.8.2
       uuid: 11.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@motiadev/adapter-redis-cron@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
+  '@motiadev/adapter-redis-cron@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
     dependencies:
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
       redis: 5.10.0
       uuid: 11.1.0
 
-  '@motiadev/adapter-redis-state@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
+  '@motiadev/adapter-redis-state@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
     dependencies:
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
       redis: 5.10.0
 
-  '@motiadev/adapter-redis-streams@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
+  '@motiadev/adapter-redis-streams@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))':
     dependencies:
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
       redis: 5.10.0
 
-  '@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)':
+  '@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)':
     dependencies:
-      '@amplitude/analytics-node': 1.5.26
+      '@amplitude/analytics-node': 1.5.27
       '@standard-schema/spec': 1.0.0
       ajv: 8.17.1
       body-parser: 1.20.4
@@ -3983,12 +3983,12 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@motiadev/plugin-bullmq@0.15.5-beta.173(@motiadev/adapter-bullmq-events@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)))(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/plugin-bullmq@0.15.4-beta.170-980856(@motiadev/adapter-bullmq-events@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)))(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
-      '@motiadev/adapter-bullmq-events': 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/stream-client-react': 0.15.5-beta.173(react@19.2.1)
-      '@motiadev/ui': 0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@motiadev/adapter-bullmq-events': 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856(react@19.2.1)
+      '@motiadev/ui': 0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       '@tanstack/react-query': 5.90.12(react@19.2.1)
       bullmq: 5.65.1
       date-fns: 3.6.0
@@ -4003,12 +4003,12 @@ snapshots:
       - supports-color
       - use-sync-external-store
 
-  '@motiadev/plugin-endpoint@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/plugin-endpoint@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
       '@monaco-editor/react': 4.7.0(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/stream-client-react': 0.15.5-beta.173(react@19.2.1)
-      '@motiadev/ui': 0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856(react@19.2.1)
+      '@motiadev/ui': 0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       clsx: 2.1.1
       json-schema: 0.4.0
       lucide-react: 0.555.0(react@19.2.1)
@@ -4024,11 +4024,11 @@ snapshots:
       - react-dom
       - use-sync-external-store
 
-  '@motiadev/plugin-logs@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-browser@0.15.5-beta.173)(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/plugin-logs@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-browser@0.15.4-beta.170-980856)(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/stream-client-browser': 0.15.5-beta.173
-      '@motiadev/ui': 0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/stream-client-browser': 0.15.4-beta.170-980856
+      '@motiadev/ui': 0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       lucide-react: 0.555.0(react@19.2.1)
       react: 19.2.1
       react18-json-view: 0.2.9(react@19.2.1)
@@ -4038,11 +4038,11 @@ snapshots:
       - immer
       - use-sync-external-store
 
-  '@motiadev/plugin-observability@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/plugin-observability@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/stream-client-react': 0.15.5-beta.173(react@19.2.1)
-      '@motiadev/ui': 0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856(react@19.2.1)
+      '@motiadev/ui': 0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       '@radix-ui/react-popover': 1.1.15(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       date-fns: 4.1.0
       lucide-react: 0.555.0(react@19.2.1)
@@ -4056,11 +4056,11 @@ snapshots:
       - react-dom
       - use-sync-external-store
 
-  '@motiadev/plugin-states@0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/plugin-states@0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))(@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1)))(@types/react@19.2.7)(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
       '@monaco-editor/react': 4.7.0(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/ui': 0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/ui': 0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       lucide-react: 0.555.0(react@19.2.1)
       react18-json-view: 0.2.9(react@19.2.1)
       zustand: 5.0.9(@types/react@19.2.7)(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
@@ -4072,30 +4072,30 @@ snapshots:
       - react-dom
       - use-sync-external-store
 
-  '@motiadev/stream-client-browser@0.15.5-beta.173':
+  '@motiadev/stream-client-browser@0.15.4-beta.170-980856':
     dependencies:
-      '@motiadev/stream-client': 0.15.5-beta.173
+      '@motiadev/stream-client': 0.15.4-beta.170-980856
       uuid: 13.0.0
 
-  '@motiadev/stream-client-node@0.15.5-beta.173':
+  '@motiadev/stream-client-node@0.15.4-beta.170-980856':
     dependencies:
-      '@motiadev/stream-client': 0.15.5-beta.173
+      '@motiadev/stream-client': 0.15.4-beta.170-980856
       uuid: 13.0.0
       ws: 8.18.3
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@motiadev/stream-client-react@0.15.5-beta.173(react@19.2.1)':
+  '@motiadev/stream-client-react@0.15.4-beta.170-980856(react@19.2.1)':
     dependencies:
-      '@motiadev/stream-client-browser': 0.15.5-beta.173
+      '@motiadev/stream-client-browser': 0.15.4-beta.170-980856
       react: 19.2.1
 
-  '@motiadev/stream-client@0.15.5-beta.173':
+  '@motiadev/stream-client@0.15.4-beta.170-980856':
     dependencies:
       uuid: 13.0.0
 
-  '@motiadev/ui@0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/ui@0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
       '@radix-ui/react-checkbox': 1.3.3(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@radix-ui/react-dropdown-menu': 2.1.16(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
@@ -4120,12 +4120,12 @@ snapshots:
       - immer
       - use-sync-external-store
 
-  '@motiadev/workbench@0.15.5-beta.173(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(jiti@2.6.1)(lightningcss@1.30.2)(monaco-editor@0.55.1)(redis@5.10.0)(tsx@4.21.0)(use-sync-external-store@1.6.0(react@19.2.1))':
+  '@motiadev/workbench@0.15.4-beta.170-980856(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(jiti@2.6.1)(lightningcss@1.30.2)(monaco-editor@0.55.1)(redis@5.10.0)(tsx@4.21.0)(use-sync-external-store@1.6.0(react@19.2.1))':
     dependencies:
       '@monaco-editor/react': 4.7.0(monaco-editor@0.55.1)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/stream-client-react': 0.15.5-beta.173(react@19.2.1)
-      '@motiadev/ui': 0.15.5-beta.173(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/stream-client-react': 0.15.4-beta.170-980856(react@19.2.1)
+      '@motiadev/ui': 0.15.4-beta.170-980856(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(use-sync-external-store@1.6.0(react@19.2.1))
       '@radix-ui/react-tooltip': 1.2.8(@types/react@19.2.7)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@tailwindcss/postcss': 4.1.17
       '@vitejs/plugin-react': 5.1.2(vite@7.2.7(@types/node@24.10.2)(jiti@2.6.1)(lightningcss@1.30.2)(tsx@4.21.0))
@@ -5069,7 +5069,7 @@ snapshots:
 
   base64-js@1.5.1: {}
 
-  baseline-browser-mapping@2.9.5: {}
+  baseline-browser-mapping@2.9.6: {}
 
   bignumber.js@9.3.1: {}
 
@@ -5107,7 +5107,7 @@ snapshots:
 
   browserslist@4.28.1:
     dependencies:
-      baseline-browser-mapping: 2.9.5
+      baseline-browser-mapping: 2.9.6
       caniuse-lite: 1.0.30001760
       electron-to-chromium: 1.5.267
       node-releases: 2.0.27
@@ -5257,7 +5257,7 @@ snapshots:
     dependencies:
       luxon: 3.7.2
 
-  cron@4.3.5:
+  cron@4.4.0:
     dependencies:
       '@types/luxon': 3.7.1
       luxon: 3.7.2
@@ -6179,22 +6179,22 @@ snapshots:
       dompurify: 3.2.7
       marked: 14.0.0
 
-  motia@0.15.5-beta.173(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(lightningcss@1.30.2)(monaco-editor@0.55.1)(typescript@5.9.3)(use-sync-external-store@1.6.0(react@19.2.1)):
+  motia@0.15.4-beta.170-980856(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(lightningcss@1.30.2)(monaco-editor@0.55.1)(typescript@5.9.3)(use-sync-external-store@1.6.0(react@19.2.1)):
     dependencies:
-      '@amplitude/analytics-node': 1.5.26
-      '@motiadev/adapter-bullmq-events': 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
-      '@motiadev/adapter-redis-cron': 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
-      '@motiadev/adapter-redis-state': 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
-      '@motiadev/adapter-redis-streams': 0.15.5-beta.173(@motiadev/core@0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
-      '@motiadev/core': 0.15.5-beta.173(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
-      '@motiadev/stream-client-node': 0.15.5-beta.173
-      '@motiadev/workbench': 0.15.5-beta.173(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(jiti@2.6.1)(lightningcss@1.30.2)(monaco-editor@0.55.1)(redis@5.10.0)(tsx@4.21.0)(use-sync-external-store@1.6.0(react@19.2.1))
+      '@amplitude/analytics-node': 1.5.27
+      '@motiadev/adapter-bullmq-events': 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
+      '@motiadev/adapter-redis-cron': 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
+      '@motiadev/adapter-redis-state': 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
+      '@motiadev/adapter-redis-streams': 0.15.4-beta.170-980856(@motiadev/core@0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3))
+      '@motiadev/core': 0.15.4-beta.170-980856(@types/node@24.10.2)(redis@5.10.0)(typescript@5.9.3)
+      '@motiadev/stream-client-node': 0.15.4-beta.170-980856
+      '@motiadev/workbench': 0.15.4-beta.170-980856(@types/node@24.10.2)(@types/react@19.2.7)(eslint@9.39.1(jiti@2.6.1))(jiti@2.6.1)(lightningcss@1.30.2)(monaco-editor@0.55.1)(redis@5.10.0)(tsx@4.21.0)(use-sync-external-store@1.6.0(react@19.2.1))
       antlr4ts: 0.5.0-alpha.4
       archiver: 7.0.1
       axios: 1.13.2
       chokidar: 4.0.3
       commander: 13.1.0
-      cron: 4.3.5
+      cron: 4.4.0
       dotenv: 16.6.1
       esbuild: 0.25.12
       express: 4.22.1

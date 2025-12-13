@@ -197,7 +197,7 @@ export const handler: Handlers['SubmitReview'] = async (req, { emit, logger, sta
         reviewId,
         repository: reviewContext.repository,
         repositoryOwner: reviewContext.repositoryOwner,
-        pullRequestNumber: reviewContext.pullRequestNumber,
+        pullRequestNumber: reviewContext.pullRequestNumber!,
         commitSha: reviewContext.commitSha,
         branch: reviewContext.branch
       }

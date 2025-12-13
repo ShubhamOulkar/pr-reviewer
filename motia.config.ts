@@ -1,11 +1,10 @@
 import path from 'node:path'
-import { config, type MotiaPlugin, type MotiaPluginContext } from '@motiadev/core'
-
-const statesPlugin = require('@motiadev/plugin-states/plugin')
-const endpointPlugin = require('@motiadev/plugin-endpoint/plugin')
-const logsPlugin = require('@motiadev/plugin-logs/plugin')
-const observabilityPlugin = require('@motiadev/plugin-observability/plugin')
-const bullmqPlugin = require('@motiadev/plugin-bullmq/plugin')
+import { config, type MotiaPlugin, type MotiaPluginContext } from 'motia'
+import endpointPlugin from '@motiadev/plugin-endpoint/plugin'
+import logsPlugin from '@motiadev/plugin-logs/plugin'
+import observabilityPlugin from '@motiadev/plugin-observability/plugin'
+import statesPlugin from '@motiadev/plugin-states/plugin'
+import bullmqPlugin from '@motiadev/plugin-bullmq/plugin'
 
 /**
  * Code Review Dashboard Plugin

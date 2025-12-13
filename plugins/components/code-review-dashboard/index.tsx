@@ -66,12 +66,6 @@ export const CodeReviewDashboard: React.FC = () => {
   const [commitSha, setCommitSha] = useState('')
 
   useEffect(() => {
-    fetchReviews()
-    const interval = setInterval(fetchReviews, 5000)
-    return () => clearInterval(interval)
-  }, [])
-
-  useEffect(() => {
     if (selectedReview) {
       const ws = new WebSocket(
         `${window.location.protocol === 'https:' ? 'wss:' : 'ws:'}//${window.location.host}/streams/reviewProgress/${selectedReview}`

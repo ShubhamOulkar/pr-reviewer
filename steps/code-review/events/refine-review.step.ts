@@ -1,8 +1,8 @@
 import { EventConfig, Handlers } from 'motia'
 import { z } from 'zod'
-import { fetchDiffFromGitHub } from 'src/utils/fetchDiffGithub'
-import { type RefinedReview, refinedJson, refinedReviewSchema } from 'src/schema/schema'
-import { getGeminiAIChatService } from 'src/gemini-service/gemini-service'
+import { fetchDiffFromGitHub } from 'service/utils/fetchDiffGithub'
+import { type RefinedReview, refinedJson, refinedReviewSchema } from 'service/schema/schema'
+import { getGeminiAIChatService } from 'service/gemini-service/gemini-service'
 
 /**
  * Input schema for the Refiner node
@@ -21,8 +21,8 @@ export const config: EventConfig = {
   name: 'RefineReview',
   description: 'Refiner Agent: Consolidates draft and critique into final actionable review with prioritized findings',
   subscribes: ['review.critique_completed'],
-  emits: [],
-  flows: ['code-review-pipeline'],
+  emits: ['review.completed'],
+  flows:['code-review-pipeline'],
   input: inputSchema
 }
 
@@ -210,57 +210,13 @@ Context:
 - Branch: ${context.branch}
 - PR Title: ${context.title || 'N/A'}
 - Author: ${context.author}
-
-Produce the final review as JSON:
-{
-  "reviewId": "${context.reviewId}",
-  "summary": "<concise overall assessment>",
-  "overallScore": <0-100>,
-  "recommendation": "<approve|request_changes|comment>",
-  "findings": [
-    {
-      "id": "<unique-id>",
-      "category": "<category>",
-      "severity": "<severity>",
-      "priority": <1-N where 1 is highest priority>,
-      "title": "<clear title>",
-      "description": "<detailed description>",
-      "file": "<filename>",
-      "lineStart": <line>,
-      "lineEnd": <optional>,
-      "codeSnippet": "<relevant code>",
-      "suggestedFix": "<complete code fix>",
-      "testAssertion": "<suggested test if applicable>",
-      "explanation": "<why this matters to the business>",
-      "impact": "<what could go wrong>",
-      "effortEstimate": "<trivial|easy|moderate|complex>",
-      "relatedFindings": ["<other-finding-id>"]
-    }
-  ],
-  "highlights": {
-    "critical": <count>,
-    "high": <count>,
-    "medium": <count>,
-    "low": <count>,
-    "info": <count>
-  },
-  "categories": {
-    "bugs": <count>,
-    "security": <count>,
-    "performance": <count>,
-    "style": <count>,
-    "maintainability": <count>,
-    "testCoverage": <count>
-  },
-  "executiveSummary": "<2-3 sentence summary for stakeholders>",
-  "positiveAspects": ["<what's good about this PR>"],
-  "areasForImprovement": ["<general areas to improve>"]
-}`
+`
 
   try {
     const ai = getGeminiAIChatService();
     const data = await ai.generateWithContext(userPrompt, systemPrompt, 0.2, 16384, refinedJson);
-    const validate = refinedReviewSchema.parse(data);
+    const parse = JSON.parse(data);
+    const validate = refinedReviewSchema.parse(parse);
     return validate;
   } catch (error) {
     if (error instanceof z.ZodError) {
